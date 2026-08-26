@@ -1,0 +1,12 @@
+com\stockmarket\controller\DashboardController$1.class
+com\stockmarket\controller\DashboardController.class
+com\stockmarket\service\AlphaVantageService.class
+com\stockmarket\repository\WatchlistRepository.class
+com\stockmarket\model\Watchlist.class
+com\stockmarket\model\WatchlistItemModel.class
+com\stockmarket\Main.class
+com\stockmarket\model\StockQuote.class
+com\stockmarket\StockMarketApplication.class
+com\stockmarket\controller\DashboardController$2.class
+com\stockmarket\model\StockHistory.class
+com\stockmarket\service\WatchlistService.class

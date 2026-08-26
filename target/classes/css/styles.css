@@ -1,0 +1,224 @@
+/* Modern Dark Theme Design System for Stock Market Dashboard */
+
+/* Variables principales y contenedor raíz */
+.main-container {
+    -fx-background-color: #0d111d; /* Fondo oscuro moderno */
+    -fx-font-family: "Segoe UI", -apple-system, Roboto, Helvetica, sans-serif;
+}
+
+/* Sidebar Estilos */
+.sidebar {
+    -fx-background-color: #161b26; /* Contendor sidebar un poco más claro */
+    -fx-border-color: #212631;
+    -fx-border-width: 0 1 0 0; /* Línea de borde derecha */
+    -fx-pref-width: 320px;
+}
+
+.sidebar-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #58a6ff; /* Azul neón */
+    -fx-text-alignment: left;
+}
+
+/* Inputs de Texto */
+.search-input {
+    -fx-background-color: #0d111d;
+    -fx-text-fill: #e6edf3;
+    -fx-border-color: #30363d;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8 12;
+    -fx-font-size: 13px;
+}
+.search-input:focused {
+    -fx-border-color: #58a6ff;
+}
+
+/* Botones con estilo Glassmorphic/Acento moderno */
+.btn-primary {
+    -fx-background-color: #1f6feb;
+    -fx-text-fill: white;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-padding: 8 16;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+.btn-primary:hover {
+    -fx-background-color: #388bfd;
+}
+
+.btn-success {
+    -fx-background-color: #238636;
+    -fx-text-fill: white;
+    -fx-background-radius: 6px;
+    -fx-padding: 8 16;
+    -fx-font-weight: bold;
+}
+.btn-success:hover {
+    -fx-background-color: #2ea043;
+}
+
+.btn-danger {
+    -fx-background-color: #da3633;
+    -fx-text-fill: white;
+    -fx-background-radius: 6px;
+    -fx-padding: 8 12;
+    -fx-font-weight: bold;
+}
+.btn-danger:hover {
+    -fx-background-color: #f85149;
+}
+
+/* Tablas con diseño limpio */
+.watchlist-table, .search-results-table {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-border-color: #30363d;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+}
+.watchlist-table .column-header-background, .search-results-table .column-header-background {
+    -fx-background-color: #212631;
+}
+.watchlist-table .column-header, .search-results-table .column-header {
+    -fx-background-color: transparent;
+    -fx-text-fill: #8b949e;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+.watchlist-table .table-row-cell, .search-results-table .table-row-cell {
+    -fx-background-color: #161b26;
+    -fx-text-fill: #e6edf3;
+    -fx-border-color: #212631;
+    -fx-border-width: 0 0 1 0;
+}
+.watchlist-table .table-row-cell:selected, .search-results-table .table-row-cell:selected {
+    -fx-background-color: #1f6feb33;
+    -fx-border-color: #1f6feb;
+}
+
+/* Área de Contenido Principal */
+.content-area {
+    -fx-background-color: #0d111d;
+}
+
+/* Ficha de Detalles de la Acción Seleccionada */
+.detail-header-card {
+    -fx-background-color: #161b26;
+    -fx-border-color: #30363d;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 15 25;
+}
+
+.stock-title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.stock-subtitle-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #8b949e;
+}
+
+.stock-price-label {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00ff87; /* verde neón */
+}
+
+.stock-change-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00ff87;
+}
+
+/* Alertas */
+.alert-banner {
+    -fx-background-color: #ff00551a; /* Rojo con transparencia */
+    -fx-border-color: #ff0055;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 10 20;
+}
+
+.alert-banner-text {
+    -fx-text-fill: #ff0055;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.btn-alert-clear {
+    -fx-background-color: #ff0055;
+    -fx-text-fill: white;
+    -fx-background-radius: 4px;
+    -fx-padding: 5 10;
+    -fx-font-size: 12px;
+}
+
+/* Personalización del Gráfico */
+.chart-container {
+    -fx-background-color: #161b26;
+    -fx-border-color: #30363d;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 20;
+}
+
+.chart-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.custom-chart {
+    -fx-legend-visible: false;
+}
+
+.custom-chart .chart-plot-background {
+    -fx-background-color: #161b26;
+}
+
+.custom-chart .chart-vertical-grid-lines,
+.custom-chart .chart-horizontal-grid-lines {
+    -fx-stroke: #212631;
+}
+
+.axis {
+    -fx-tick-label-fill: #8b949e;
+    -fx-tick-label-font-size: 10px;
+    -fx-axis-label-fill: #8b949e;
+}
+
+/* Línea del gráfico de cotizaciones */
+.custom-chart .default-color0.chart-series-line {
+    -fx-stroke: #58a6ff;
+    -fx-stroke-width: 3px;
+}
+
+/* Puntos en la línea */
+.custom-chart .default-color0.chart-line-symbol {
+    -fx-background-color: #58a6ff, #0d111d;
+    -fx-background-insets: 0, 2;
+    -fx-background-radius: 4px, 2px;
+    -fx-padding: 4px;
+}
+
+/* Caja de configuración de alertas en la base */
+.alert-config-box {
+    -fx-background-color: #161b26;
+    -fx-border-color: #30363d;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 15 20;
+}
+
+.alert-config-label {
+    -fx-text-fill: #e6edf3;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
